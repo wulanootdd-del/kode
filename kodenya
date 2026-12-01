@@ -12,3 +12,13 @@ cd /latihan
 sudo mariadb < ujian_radit.sql
 
 sudo MariaDB
+
+
+CREATE USER 'admin_ujian'@'localhost'
+IDENTIFIED BY '123';
+
+
+GRANT ALL PRIVILEGES ON ujian_radit.*
+TO 'admin_ujian'@'localhost';
+
+FLUSH PRIVILEGES;
