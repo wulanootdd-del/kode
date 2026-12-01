@@ -1,0 +1,14 @@
+cd /var/www/html
+
+sudo mkdir /var/www/html/adit
+cd /var/www/html/adit
+
+sudo git clone https://github.com/wulanootdd-del/php.git .
+===============
+
+sudo git clone https://github.com/wulanootdd-del/latihan.git
+cd /latihan
+
+sudo mariadb < ujian_radit.sql
+
+sudo MariaDB
